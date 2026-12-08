@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/blender_lib",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "React state + sync layer for the Blender web viewer/editor: op-apply reducer, zustand document store, undo/redo, socket sync, react-query data hooks",
   "type": "module",
   "main": "./dist/index.js",
@@ -30,7 +30,7 @@
   "dependencies": {
     "@sudobility/blender_client": "^0.1.0",
     "@sudobility/blender_types": "^0.1.0",
-    "@sudobility/gltf_types": "^0.2.0",
+    "@sudobility/gltf_types": "^0.3.0",
     "zustand": "~5.0.2"
   },
   "peerDependencies": {
