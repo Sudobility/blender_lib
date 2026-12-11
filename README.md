@@ -13,9 +13,9 @@ the app composes `@sudobility/gltf_editor` with this store.
 - `BlenderClientProvider`, `useBlenderClient`, `useScenes`, `useScene`, `useDocument` —
   react-query data hooks scoped to a `BlenderApiClient`.
 
-## Peers / deps
+## Peers
 
-Peers: `react`, `react-dom`, `@tanstack/react-query`. Deps: `@sudobility/gltf_types`,
+`react`, `react-dom`, `@tanstack/react-query`, `@sudobility/gltf_types`,
 `@sudobility/blender_types`, `@sudobility/blender_client`, `zustand`.
 
 Requires a `.npmrc` with `@sudobility:registry=https://npm.pkg.github.com` and a

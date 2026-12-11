@@ -20,4 +20,9 @@ export {
   useScene,
   useDocument,
 } from './hooks/index.js';
-export { createSync, type SyncOptions, type SyncHandle } from './sync/index.js';
+export {
+  createSync,
+  type SyncOptions,
+  type SyncStatus,
+  type SyncHandle,
+} from './sync/index.js';

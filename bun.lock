@@ -4,14 +4,11 @@
   "workspaces": {
     "": {
       "name": "@sudobility/blender_lib",
-      "dependencies": {
-        "@sudobility/blender_client": "^0.1.0",
-        "@sudobility/blender_types": "^0.1.0",
-        "@sudobility/gltf_types": "^0.1.0",
-        "zustand": "~5.0.2",
-      },
       "devDependencies": {
         "@eslint/js": "~9.39.5",
+        "@sudobility/blender_client": "^0.1.2",
+        "@sudobility/blender_types": "^0.1.1",
+        "@sudobility/gltf_types": "^0.3.2",
         "@tanstack/react-query": "~5.62.0",
         "@types/node": "~22.20.0",
         "@types/react": "~18.3.12",
@@ -27,11 +24,16 @@
         "rimraf": "~6.1.3",
         "typescript": "~5.9.3",
         "vitest": "~4.1.12",
+        "zustand": "~5.0.2",
       },
       "peerDependencies": {
+        "@sudobility/blender_client": "^0.1.2",
+        "@sudobility/blender_types": "^0.1.1",
+        "@sudobility/gltf_types": "^0.3.2",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
         "react-dom": ">=18.0.0",
+        "zustand": "~5.0.2",
       },
     },
   },
@@ -110,11 +112,11 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/blender_client": ["@sudobility/blender_client@0.1.0", "https://npm.pkg.github.com/download/@sudobility/blender_client/0.1.0/93faf7febde648396b94eb1d71c1c2144e366600", { "dependencies": { "@sudobility/blender_types": "^0.1.0", "@sudobility/gltf_types": "^0.1.0", "zod": "~4.6.5" } }, "sha512-ZV9qqw3ISwSEaVWZrYfBJJZm9U1D2RLdOCWqUhlB5+NhdY7wBLCDtHwAFtyhjdVd5u0N56Rdh7dyZWzCFOJMaQ=="],
+    "@sudobility/blender_client": ["@sudobility/blender_client@0.1.2", "https://npm.pkg.github.com/download/@sudobility/blender_client/0.1.2/2197af4205230f41154ad8d8ddf0da09e67f2ad9", { "peerDependencies": { "@sudobility/blender_types": "^0.1.1", "@sudobility/gltf_types": "^0.3.2", "zod": "~4.6.5" } }, "sha512-EuHgYb5QJiO5efMJb/d0T/lbKmtCPddzr8VfPdsEfKqnOCrJm1lsgnPYw3J8TXsM6AnH49T9J58PphGgS6+C5g=="],
 
-    "@sudobility/blender_types": ["@sudobility/blender_types@0.1.0", "https://npm.pkg.github.com/download/@sudobility/blender_types/0.1.0/b4cb3ccc80410596de5a92c55ac0e2665c61300b", { "dependencies": { "@sudobility/gltf_types": "^0.1.0", "zod": "~4.6.5" } }, "sha512-xulTQgWEMU0hZUm/YTY0arFjykrATDj1fHkqO1JO70Wc1xAys65oPimKLFJKzc1U4884lPmsIqA0FStL8rCHeA=="],
+    "@sudobility/blender_types": ["@sudobility/blender_types@0.1.1", "https://npm.pkg.github.com/download/@sudobility/blender_types/0.1.1/307c75d273f0cc90943990292dce4d88cc259015", { "peerDependencies": { "@sudobility/gltf_types": "^0.3.2", "zod": "~4.6.5" } }, "sha512-cG7IadD5yp2bE7xNraM35Bn6UtMx1WArLv+qI5ZHQ2uo25wtDmx3EQAdQVfVSBKvjWoBtAfYfyVSdl0ButQRLA=="],
 
-    "@sudobility/gltf_types": ["@sudobility/gltf_types@0.1.0", "https://npm.pkg.github.com/download/@sudobility/gltf_types/0.1.0/6685edeaa2559faa239ec4ca0ae0427864ae1526", { "dependencies": { "zod": "~4.6.5" } }, "sha512-KaU+IggyAdsiv6Fbic404J2eqtGz00HeN2VPAdv1PI5CNlfi0ZeSZ6b2WJ7icPzbCG56GHS9qLkzoyYUQbHSNA=="],
+    "@sudobility/gltf_types": ["@sudobility/gltf_types@0.3.2", "https://npm.pkg.github.com/download/@sudobility/gltf_types/0.3.2/59bf340a728e3ecd27834c07839cc6e7eff19633", { "peerDependencies": { "zod": "~4.6.5" } }, "sha512-UjRF+xIRF57Kr6pvOmPJJt05jd+zKbQLbNzSE3C824t2CiAaxjK2t5TkNEwsKfve8oJr7P47TBqLlFl+6SoYhA=="],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.62.16", "", {}, "sha512-9Sgft7Qavcd+sN0V25xVyo0nfmcZXBuODy3FVG7BMWTg1HMLm8wwG5tNlLlmSic1u7l1v786oavn+STiFaPH2g=="],
 

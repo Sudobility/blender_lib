@@ -5,8 +5,8 @@ the app composes `@sudobility/gltf_editor` with this store. Part of the design i
 `blender_plans` repo.
 
 ## Stack
-- TypeScript (strict), ESM, JSX. Deps: gltf_types, blender_types, blender_client, zustand.
-- Peers: react, react-dom, @tanstack/react-query.
+- TypeScript (strict), ESM, JSX.
+- Runtime peers include `@sudobility/blender_client`, `@sudobility/blender_types`, `@sudobility/gltf_types`, `@tanstack/react-query`, `react`, `react-dom`, `zustand`.
 - Build: `tsc -p tsconfig.build.json && node scripts/fix-esm-imports.mjs`; vitest; eslint/prettier.
 - Published `@sudobility/blender_lib` to GitHub Packages via `Sudobility/workflows` CI.
 
